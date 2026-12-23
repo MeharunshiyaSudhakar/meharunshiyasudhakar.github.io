@@ -48,13 +48,14 @@ nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:cent
 nav a{padding-block:10px;text-decoration:none;font-weight:500;font-size:16px}nav a:hover{color:var(--hot)}
 nav b{margin-right:auto;font-stretch:115%}nav button{font-size:15px;padding:0 14px}
 header{padding:0 max(5vw,18px) clamp(30px,5vw,60px);max-width:1360px;margin:auto}
-header .slot{height:min(68vh,74vw);min-height:420px;margin-top:-10px}
+header .slot{height:min(68vh,74vw);min-height:300px;margin-top:-10px}
 #role{font-size:clamp(19px,2.1vw,28px);line-height:1.2;margin:10px 0 0;color:#fff;width:max-content}#role b{font-weight:800}#role em{font-weight:400}
 #name{display:flex;justify-content:flex-start;letter-spacing:-.02em;font-size:10.5vw;font-weight:900;overflow:hidden;margin-top:-17vh;background:none;padding-bottom:.06em}
 #name span{flex:none;background:linear-gradient(180deg,#fff 25%,#7f8596 95%);background-clip:text;-webkit-background-clip:text;color:transparent}
 .lead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:end;margin-top:14px}
 .lead p{font-size:clamp(19px,2vw,25px);line-height:1.4;max-width:62ch}
 .cta{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--hot);color:#14040a;font-weight:700;text-decoration:none}
+@media(max-height:680px) and (min-width:701px){header .slot{height:61vh}#role{margin-top:4px}.lead{margin-top:6px}header{padding-bottom:18px}}
 @media(max-width:700px){nav b{width:100%;margin:0}nav{gap:0 16px;position:relative}.lead{grid-template-columns:minmax(0,1fr)}.cta{justify-self:start}header .slot{height:92vw;min-height:0}#name{margin-top:-13vw}}
 </style>
 <nav aria-label="Main"><b>Meharunshiya S</b><a href="#about">Intro</a><a href="#work">Work</a><a href="#research">Research</a><a href="#path">Experience</a><a href="#wins">Awards</a><a href="#game">Game</a><a href="#contact">Contact</a><button id="motion" aria-pressed="false">Pause motion</button></nav>
