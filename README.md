@@ -2,6 +2,8 @@
 
 Personal portfolio of Meharunshiya S, software developer.
 
+Live site: https://meharunshiyasudhakar.github.io
+
 ## What's on the page
 
 - An opening where a bouncing dot knocks the letters of my name into place, then flips them into the word PORTFOLIO
